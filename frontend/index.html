@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <div id="0">Id</div>
+        <div id="1">Name</div>
+        <div id="2">Email</div>
+        <div id="3">Age</div>
+        <div id="4">Rollno</div>
+        <div id="5">Subject</div>
+        <div id="6">Choose</div>
+        <div id="7">Submit</div>
+
+        <textarea name="id" id="id" cols="30" rows="1"></textarea>
+        <textarea name="name" id="name" cols="30" rows="1"></textarea>
+        <textarea name="email" id="email" cols="30" rows="1"></textarea>
+        <textarea name="Age" id="Age" cols="30" rows="1"></textarea>
+        <textarea name="Rollno" id="Rollno" cols="30" rows="1"></textarea>
+        <textarea name="subject" id="subject" cols="30" rows="1"></textarea>
+        <select name="options">
+            <option value="Select" default selected>Select</option> 
+            <option value="create">Create</option> 
+            <option value="get">Get</option> 
+            <option value="getAll">GetAll</option> 
+            <option value="update">Update</option> 
+            <option value="delete-soft">Delete-Soft</option> 
+            <option value="delete">Delete</option> 
+        </select>
+        <button id="Submit">Submit</button>
+    </div>
+    <p id="result" role="status" aria-live="polite"></p>
+    <script src="script.js"></script>
+</body>
+</html>

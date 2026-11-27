@@ -1,0 +1,16 @@
+#main{
+    display: grid;
+    grid-template-columns:1fr 2fr 3fr 1fr 1fr 2fr 1fr 1fr;
+    margin: 50px 50px 0 50px ;
+    font-size: 1.8em;
+    text-align: center;
+    gap: 10px;
+}
+textarea{
+    font-size: 1.5em;
+    text-align: center;
+}
+select{
+    font-size: 0.5em;
+
+}
